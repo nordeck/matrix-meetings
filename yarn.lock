@@ -5145,7 +5145,7 @@ i18next-cli@^1.50.3:
     react-i18next "^16.5.8"
     yaml "^2.8.2"
 
-i18next-fs-backend@^2.6.12:
+i18next-fs-backend@^2.7.3:
   version "2.7.3"
   resolved "https://registry.yarnpkg.com/i18next-fs-backend/-/i18next-fs-backend-2.7.3.tgz#0547b84301456e1dd0a847bd77c9f761539e8de7"
   integrity sha512-VEiKwfe4CYKh2LCOtdEWAIS63Z2Gyus22HDHzuiRzeTqArewBXNOJrX5G8WOZxm9qE1BNj0ejiqPirQoST8DtQ==
@@ -5155,10 +5155,10 @@ i18next-http-backend@^4.0.10:
   resolved "https://registry.yarnpkg.com/i18next-http-backend/-/i18next-http-backend-4.0.10.tgz#f16d8dc137dbbc9fd27508ca753fcec48b724a68"
   integrity sha512-CfdQuwIVijbrS/fmiTAQYcYyje4nMbH9aIjKYhhm5bgVmWKWLOM1F7qrA1o63Jl1JxQcRjdtWhKlvDzyqV9aPg==
 
-i18next-http-middleware@^3.10.0:
-  version "3.11.0"
-  resolved "https://registry.yarnpkg.com/i18next-http-middleware/-/i18next-http-middleware-3.11.0.tgz#3c7381a68d8cd9852e85585797728e47a8f4d0d8"
-  integrity sha512-qsebtb2ZksvmQbeU5ssPaXdLIrhzJdOVAgNaUUHEZpLrOCHP1FRypTpI+KiBuuCUTbriDV71+BW4JOhiAQlKEA==
+i18next-http-middleware@^3.11.1:
+  version "3.11.2"
+  resolved "https://registry.yarnpkg.com/i18next-http-middleware/-/i18next-http-middleware-3.11.2.tgz#fdf636bcf24a3bc6b7b3858fe2d365df2f7ee7b2"
+  integrity sha512-OMXLbyjx8+/sOy6uov9tnWIjmHkRU76By7KUR6FLfK8XoKj1ELpHlvOqRrwluamZS/eG9UtQMUTxpc8/rVuoXw==
 
 i18next-resources-for-ts@^2.0.2:
   version "2.0.2"
