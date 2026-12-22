@@ -18,7 +18,7 @@ import { WidgetApiImpl } from '@matrix-widget-toolkit/api';
 import { getEnvironment, getNonce } from '@matrix-widget-toolkit/mui';
 import React from 'react';
 import { createRoot } from 'react-dom/client';
-import { BrowserRouter } from 'react-router-dom';
+import { BrowserRouter } from 'react-router';
 import AppContainer from './AppContainer';
 import './i18n';
 import { widgetCapabilities } from './widgetCapabilities';
