@@ -15,7 +15,7 @@
  */
 
 import { Box } from '@mui/material';
-import { Route, Routes } from 'react-router-dom';
+import { Route, Routes } from 'react-router';
 import { CockpitPanel } from './components/cockpit/CockpitPanel';
 import { MeetingsPanel } from './components/meetings/MeetingsPanel';
 import {
