@@ -4910,7 +4910,7 @@ i18next-http-backend@^4.0.10:
   resolved "https://registry.yarnpkg.com/i18next-http-backend/-/i18next-http-backend-4.0.10.tgz#f16d8dc137dbbc9fd27508ca753fcec48b724a68"
   integrity sha512-CfdQuwIVijbrS/fmiTAQYcYyje4nMbH9aIjKYhhm5bgVmWKWLOM1F7qrA1o63Jl1JxQcRjdtWhKlvDzyqV9aPg==
 
-i18next-http-middleware@^3.11.1:
+i18next-http-middleware@^3.11.2:
   version "3.11.2"
   resolved "https://registry.yarnpkg.com/i18next-http-middleware/-/i18next-http-middleware-3.11.2.tgz#fdf636bcf24a3bc6b7b3858fe2d365df2f7ee7b2"
   integrity sha512-OMXLbyjx8+/sOy6uov9tnWIjmHkRU76By7KUR6FLfK8XoKj1ELpHlvOqRrwluamZS/eG9UtQMUTxpc8/rVuoXw==
