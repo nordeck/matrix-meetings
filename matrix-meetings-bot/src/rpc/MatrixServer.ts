@@ -203,12 +203,13 @@ export class MatrixServer
   onApplicationShutdown(_signal?: string): any {
     this.logger.log('application shutdown');
     this.matrixClient.stop();
-  }
-
-  close(): any {
     for (const subscriber of this.subscribers) {
       this.matrixClient.off(subscriber.botEventType, subscriber.listener);
     }
+  }
+
+  close(): any {
+    // Listeners are removed in onApplicationShutdown
   }
 
   on() {

@@ -445,7 +445,7 @@ describe('MatrixServer suite', () => {
     ).rejects.toThrow();
   });
 
-  test('listen/close test', async () => {
+  test('listen/close/onApplicationShutdown test', async () => {
     const count = Object.values(BotEventType).length;
 
     matrixServer.listen(() => {
@@ -455,6 +455,9 @@ describe('MatrixServer suite', () => {
     expect(matrixServer.subscribersLength()).toBe(count);
 
     matrixServer.close();
+    verify(matrixClientMock.off(anything(), anything())).never();
+
+    matrixServer.onApplicationShutdown();
     verify(matrixClientMock.off(anything(), anything())).times(count);
   });
 
