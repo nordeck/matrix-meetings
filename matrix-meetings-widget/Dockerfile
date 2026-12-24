@@ -4,7 +4,7 @@ FROM aquasec/trivy:0.76.2@sha256:8f6bb947dbc528902e11f2f5be52f7b519f6a39d5d148f4
 COPY --from=root yarn.lock /tmp
 RUN trivy fs --format spdx-json --scanners "license" /tmp/yarn.lock > /tmp/sbom.spdx.json
 
-FROM ghcr.io/nordeck/matrix-widget-toolkit/widget-server:1.2.5@sha256:67caa0811f39a4a34514e40c935ebd472ef0b3a8eb826dbe4a7300152959f0ce
+FROM ghcr.io/nordeck/matrix-widget-toolkit/widget-server:1.2.6@sha256:0af9f1d6b76d5c09075863f5606febceaec3c2ae775218073d46e686f74d7cb6
 
 ADD --chown=nginx:nginx dist /usr/share/nginx/html/
 
