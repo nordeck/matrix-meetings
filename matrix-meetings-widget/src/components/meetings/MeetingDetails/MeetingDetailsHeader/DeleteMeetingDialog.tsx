@@ -16,8 +16,7 @@
 
 import { navigateToRoom } from '@matrix-widget-toolkit/api';
 import { useWidgetApi } from '@matrix-widget-toolkit/react';
-import { LoadingButton } from '@mui/lab';
-import { Alert, AlertTitle } from '@mui/material';
+import { Alert, AlertTitle, Button } from '@mui/material';
 import {
   deleteCalendarEvent,
   getCalendarEnd,
@@ -155,7 +154,7 @@ export function DeleteMeetingDialog({
     );
 
     additionalButtons = (
-      <LoadingButton
+      <Button
         color="error"
         loading={deleteSingleMeetingState.loading}
         onClick={handleClickDeleteSingleMeetingConfirm}
@@ -165,7 +164,7 @@ export function DeleteMeetingDialog({
           'meetingDetails.header.deleteMeetingConfirmButton',
           'Delete meeting',
         )}
-      </LoadingButton>
+      </Button>
     );
   } else {
     description = t(
