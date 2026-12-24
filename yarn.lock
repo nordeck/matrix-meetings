@@ -943,7 +943,7 @@
     https-proxy-agent "^7.0.6"
     node-downloader-helper "^2.1.11"
 
-"@matrix-widget-toolkit/api@^5.1.0", "@matrix-widget-toolkit/api@^5.1.1":
+"@matrix-widget-toolkit/api@^5.1.0":
   version "5.1.1"
   resolved "https://registry.yarnpkg.com/@matrix-widget-toolkit/api/-/api-5.1.1.tgz#2f8e4cc0336dce7b7a675999b9e16584d8731f71"
   integrity sha512-hKLIvTA8YvmnLHq7l9QKhc3gQbENe2kLGjBtYvFMRUKrk/6zAz5o1SQrywKw+jtO5hdyx967ZVui/SiZldnPDQ==
@@ -953,10 +953,27 @@
     qs "^6.16.0"
     rxjs "^7.8.2"
 
-"@matrix-widget-toolkit/events@^1.0.0", "@matrix-widget-toolkit/events@^1.0.1":
+"@matrix-widget-toolkit/api@^5.2.0":
+  version "5.2.0"
+  resolved "https://registry.yarnpkg.com/@matrix-widget-toolkit/api/-/api-5.2.0.tgz#c3e823837dd4aede8ac1c778ea6576c47a307852"
+  integrity sha512-TrRxb2w2ivBnnpMtWpS5JHO5xus1q4OQx5M1LOlmn+VY+Rqh/eA13G4UPy3ZkepHaaanVAPK7T0MTqUMTDnwYw==
+  dependencies:
+    "@matrix-widget-toolkit/events" "^1.1.0"
+    matrix-widget-api "^1.18.0"
+    qs "^6.17.1"
+    rxjs "^7.8.2"
+
+"@matrix-widget-toolkit/events@^1.0.0":
   version "1.0.1"
   resolved "https://registry.yarnpkg.com/@matrix-widget-toolkit/events/-/events-1.0.1.tgz#0254e17c8caf48272011d0f0500f39473dff90ef"
   integrity sha512-UYTDjBd0x30TT4GyRXBV4Bwt3dCq3yzBlb7CoWkn4KgS9Yx1ypyQLUgoVCW6d1Tps/BUkScLFFOUvr9F0tlGTA==
+  dependencies:
+    joi "^18.3.2"
+
+"@matrix-widget-toolkit/events@^1.1.0":
+  version "1.1.0"
+  resolved "https://registry.yarnpkg.com/@matrix-widget-toolkit/events/-/events-1.1.0.tgz#2ffab10ba7d55d6df372444d6bdcd3f58e947c0f"
+  integrity sha512-uTiDhmIBizXZvGighPg6WucyzPGggaK8k7Glh7RvEYfz3BJ0I/lXsEhdPYVs0CEmcxAoEwZLR2yJdESoiUxMOQ==
   dependencies:
     joi "^18.3.2"
 
@@ -6616,6 +6633,14 @@ qs@^6.16.0, qs@^6.16.1, qs@~6.16.0:
   version "6.16.1"
   resolved "https://registry.yarnpkg.com/qs/-/qs-6.16.1.tgz#0643e17993e551759c85078e1f0bc4b9fe908020"
   integrity sha512-5Px6J7rfHBAGUhNQ3es4YzcOdBBw0SDcVtThJml4RdnKw4tKs2epA0kPZ+K8X+WiHktT93RHVcQ/3ym5aTCgtg==
+  dependencies:
+    es-define-property "^1.0.1"
+    side-channel "^1.1.1"
+
+qs@^6.17.1:
+  version "6.17.2"
+  resolved "https://registry.yarnpkg.com/qs/-/qs-6.17.2.tgz#f244a87940535edcae6881abb023aa196d1faa2f"
+  integrity sha512-bvpC1/FAyCs9N4zOou5SfKHfyzEnDadNuspMmBKFU7enxU6Mx2DMtDhXavBs2G3SC1SpyDhJkOk5InIIMMEksw==
   dependencies:
     es-define-property "^1.0.1"
     side-channel "^1.1.1"
