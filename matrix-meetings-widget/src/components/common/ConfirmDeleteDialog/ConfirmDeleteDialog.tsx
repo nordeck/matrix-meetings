@@ -14,7 +14,6 @@
  * limitations under the License.
  */
 
-import { LoadingButton } from '@mui/lab';
 import {
   Button,
   Dialog,
@@ -87,14 +86,14 @@ export function ConfirmDeleteDialog({
 
         {additionalButtons}
 
-        <LoadingButton
+        <Button
           color="error"
           loading={loading}
           onClick={onConfirm}
           variant="contained"
         >
           {confirmTitle}
-        </LoadingButton>
+        </Button>
       </DialogActions>
     </Dialog>
   );

@@ -87,8 +87,8 @@ beforeEach(() => {
     matches: query === '(pointer: fine)',
     media: '',
     onchange: null,
-    addListener: vi.fn(),
-    removeListener: vi.fn(),
+    addEventListener: vi.fn(),
+    removeEventListener: vi.fn(),
   }));
 });
 
