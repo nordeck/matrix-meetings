@@ -1,5 +1,19 @@
 # @nordeck/matrix-meetings-widget
 
+## 1.7.9
+
+### Patch Changes
+
+- 6e540ed: Update MUI to v6 and MUI X Date Pickers to v7 to match toolkit.
+- 7b6aba6: Update `@vector-im/matrix-bot-sdk` to 0.12.1, `luxon` to 3.7.2, `class-validator` to 0.15.1,
+  `@supercharge/promise-pool` to 3.3.0, `html-entities` to 2.6.1, `uuid` to 11.0.5,
+  `react-router` to 7.18.8, `matrix-widget-api` to 1.20.0, `timezones-ical-library` to 1.11.1,
+  development dependencies updates.
+- 6e540ed: Update `matrix-widget-toolkit` dependencies.
+- a6e77bd: Update `widget-server` base image to v1.2.6.
+- Updated dependencies [7b6aba6]
+  - @nordeck/matrix-meetings-calendar@1.0.3
+
 ## 1.7.8
 
 ### Patch Changes
