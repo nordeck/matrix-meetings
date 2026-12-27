@@ -4682,10 +4682,10 @@ i18next-cli@^1.50.3:
     react-i18next "^16.5.8"
     yaml "^2.8.2"
 
-i18next-fs-backend@^2.7.3:
-  version "2.7.3"
-  resolved "https://registry.yarnpkg.com/i18next-fs-backend/-/i18next-fs-backend-2.7.3.tgz#0547b84301456e1dd0a847bd77c9f761539e8de7"
-  integrity sha512-VEiKwfe4CYKh2LCOtdEWAIS63Z2Gyus22HDHzuiRzeTqArewBXNOJrX5G8WOZxm9qE1BNj0ejiqPirQoST8DtQ==
+i18next-fs-backend@^2.7.4:
+  version "2.7.5"
+  resolved "https://registry.yarnpkg.com/i18next-fs-backend/-/i18next-fs-backend-2.7.5.tgz#37b32d623468709b2b9101beeb93e944bb8940b3"
+  integrity sha512-5pK9zojTnKJiwp684fnRjM7sG/vD5ImvDR8H+OloSd562pXsB4EuFoqYbBeZNCtEv1d68yuKECCMF3KzLfOpEw==
 
 i18next-http-backend@^4.0.10:
   version "4.0.10"
