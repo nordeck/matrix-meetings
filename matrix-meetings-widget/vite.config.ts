@@ -34,7 +34,7 @@ export default defineConfig({
       'i18next',
       'i18next-browser-languagedetector',
       'react',
-      'react-18next',
+      'react-i18next',
       'react-dom',
       'react-redux',
     ],

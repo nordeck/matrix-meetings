@@ -40,14 +40,14 @@ export function useMeetingEmail(meeting: Meeting): UseMeetingEmail {
      extract them via i18next-parser
 
     t('meetingCard.share.messageDialIn_none', '')
-    t('meetingCard.share.messageDialIn_nopin', 'Dial-In Number: {{dialInNumber}}\nDial-In Pin: Pin not required\n')
-    t('meetingCard.share.messageDialIn_pin', 'Dial-In Number: {{dialInNumber}}\nDial-In Pin: {{dialInPin}}\n')
+    t('meetingCard.share.messageDialIn_nopin')
+    t('meetingCard.share.messageDialIn_pin')
 
     t('meetingCard.share.messageRecurrence_none', '')
-    t('meetingCard.share.messageRecurrence_present', '🔁 Recurrence: {{recurrence}}\n')
+    t('meetingCard.share.messageRecurrence_present')
 
     t('meetingCard.share.messageDescription_none', '')
-    t('meetingCard.share.messageDescription_present', '{{description}}\n')
+    t('meetingCard.share.messageDescription_present')
   */
 
   let dialInContext: 'none' | 'pin' | 'nopin' = 'none';
