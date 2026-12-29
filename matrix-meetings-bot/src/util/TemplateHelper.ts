@@ -41,13 +41,13 @@ export class TemplateHelper {
        extract them via i18next-parser
 
       t('meeting.invite.messageByOrganizer_none', '')
-      t('meeting.invite.messageByOrganizer_present', '\nyou\'ve been invited to a meeting by {{organizerDisplayName}}')
+      t('meeting.invite.messageByOrganizer_present')
 
       t('meeting.invite.messageDescription_none', '')
-      t('meeting.invite.messageDescription_present', '\n<hr><i>{{description}}</i>')
+      t('meeting.invite.messageDescription_present')
 
       t('meeting.invite.messageRecurrence_none', '')
-      t('meeting.invite.messageRecurrence_present', '\n🔁 Recurrence: {{recurrence}}<br/>')
+      t('meeting.invite.messageRecurrence_present')
     */
 
     const message = i18next.t(

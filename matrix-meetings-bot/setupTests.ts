@@ -30,6 +30,7 @@ i18next.use(i18nextBackend).init({
   debug: false,
   saveMissing: true,
   fallbackLng: 'en',
+  returnEmptyString: true,
   preload: ['en', 'de'],
   interpolation: {
     escapeValue: false,

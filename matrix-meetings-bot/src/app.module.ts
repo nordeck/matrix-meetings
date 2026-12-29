@@ -212,6 +212,7 @@ const i18nFactory: FactoryProvider<void> = {
       .use(i18nextMiddleware.LanguageDetector)
       .init({
         fallbackLng: 'en',
+        returnEmptyString: true,
         backend: {
           loadPath: `${__dirname}/static/locales/{{lng}}/{{ns}}.json`,
         },

@@ -45,6 +45,7 @@ vi.mock('./i18n', async () => {
 
   i18n.use(initReactI18next).init({
     fallbackLng: 'en',
+    returnEmptyString: true,
     interpolation: {
       escapeValue: false,
     },
