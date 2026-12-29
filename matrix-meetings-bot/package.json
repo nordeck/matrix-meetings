@@ -79,10 +79,10 @@
     "dotenv-cli": "^7.4.2",
     "eslint": "^9.39.4",
     "eslint-plugin-notice": "^1.0.0",
-    "eslint-plugin-promise": "^7.2.1",
+    "eslint-plugin-promise": "^7.3.0",
     "i18next-cli": "^1.100.0",
     "ts-mockito": "2.6.1",
-    "typescript-eslint": "^8.56.0",
+    "typescript-eslint": "^8.76.0",
     "vitest": "^5.1.2"
   },
   "files": [
