@@ -1,5 +1,20 @@
 # @nordeck/matrix-meetings-bot
 
+## 2.9.1
+
+### Patch Changes
+
+- 6642d27: Update `i18next` to 27.2.17, `react-i18next` to 18.0.5, `i18next-cli` to 1.100.0.
+- aa8333f: Update NestJS to 12.7.4.
+- 6e540ed: Update `@matrix-widget-toolkit/events` to 1.1.0.
+- 7b6aba6: Update `@vector-im/matrix-bot-sdk` to 0.12.1, `luxon` to 3.7.2, `class-validator` to 0.15.1,
+  `@supercharge/promise-pool` to 3.3.0, `html-entities` to 2.6.1, `uuid` to 11.0.5,
+  `react-router` to 7.18.8, `matrix-widget-api` to 1.20.0, `timezones-ical-library` to 1.11.1,
+  development dependencies updates.
+- Updated dependencies [6642d27]
+- Updated dependencies [7b6aba6]
+  - @nordeck/matrix-meetings-calendar@1.0.3
+
 ## 2.9.0
 
 ### Minor Changes
